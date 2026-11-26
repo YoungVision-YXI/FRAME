@@ -1,0 +1,28 @@
+
+.about-text {
+  max-width: 760px;
+}
+
+.about-text h2 {
+  margin: 40px 0 10px;
+  color: var(--gold);
+  font-size: 26px;
+}
+
+.about-list {
+  padding-right: 20px;
+  color: var(--muted);
+}
+
+
+.about-list li::marker {
+  color: var(--gold);
+}
+
+@media (max-width: 600px) {
+  .about-text h2 {
+    font-size: 22px;
+  }
+}
+
+

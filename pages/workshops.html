@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>הזמנת סדנאות ופניות | FRAME</title>
+  <link rel="icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/workshops.css">
+</head>
+<body>
+  
+
+  <div class="sparkles-box" aria-hidden="true">
+    <div class="sparkle sparkle-1"></div>
+    <div class="sparkle sparkle-2"></div>
+    <div class="sparkle sparkle-3"></div>
+    <div class="sparkle sparkle-4"></div>
+    <div class="sparkle sparkle-5"></div>
+    <div class="sparkle sparkle-6"></div>
+  </div>
+
+  <header>
+    <div class="navbar">
+      <a class="logo" href="../index.html">FRAME</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="../index.html">ראשי</a></li>
+          <li><a href="composition.html">קומפוזיציה</a></li>
+          <li><a href="gallery.html">גלריה</a></li>
+          <li><a href="about.html">אודות</a></li>
+          <li><a href="workshops.html" class="active">הזמנת סדנאות</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+  <main>
+
+    <section class="page-top">
+      <span class="small-title">הרשמה ופניות</span>
+      <h1>הזמנת סדנאות צילום בשטח</h1>
+      <p>רוצה לשפר את מיומנויות צילום הנוף שלך? מלא/י את הפרטים בטופס ונחזור אליך עם הפרטים על הסדנאות הקרובות.</p>
+    </section>
+
+    <div class="form-box">
+      <form action="thanks.html" method="GET">   
+
+        <div class="form-field">
+          <label for="full-name">שם מלא *</label>
+          <input type="text" id="full-name" name="full-name" required minlength="2" placeholder="תומר רצאבי">
+        </div>
+        <div class="form-field">
+          <label for="email">דואר אלקטרוני *</label>
+          <input type="email" id="email" name="email" required placeholder="name@example.com">
+        </div>
+        <div class="form-field">
+          <label for="phone">מספר טלפון *</label>
+          <input type="tel" id="phone" name="phone" required pattern="[0-9]{9,10}">
+        </div>
+        <div class="form-field">
+          <label for="workshop">בחר/י סדנא מבוקשת *</label>
+          <select id="workshop" name="workshop" required>
+            <option value="">-- בחר סדנא --</option>
+            <option value="composition">סדנת קומפוזיציה מתקדמת בשטח</option>
+            <option value="long-exposure">סדנת חשיפות ארוכות וצילום מים</option>
+            <option value="night">סדנת צילום לילה ושביל החלב</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="people">מספר משתתפים (1-5)</label>
+          <input type="number" id="people" name="people" min="1" max="5" value="1">
+        </div>
+        <div class="form-field">
+          <label for="date">תאריך מועדף</label>
+          <input type="date" id="date" name="date">
+        </div>
+        
+        <div class="button-group">
+          <button type="submit" class="button">שליחת טופס הרשמה</button>
+          <button type="reset" class="button reset-button">איפוס טופס</button>
+        </div>
+
+      </form>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>© כל הזכויות שמורות — FRAME מרחב ידע בצילום | <a href="about.html">אודות האתר</a></p>
+    <p>התצלומים והתוכן מבוססים על מאמריו של הצלם <a href="https://www.tomerazabi.com/" target="_blank" rel="noopener">תומר רצאבי</a></p>
+  </footer>
+
+</body>
+</html>

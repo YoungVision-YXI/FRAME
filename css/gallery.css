@@ -1,0 +1,204 @@
+
+
+.gallery-grid {
+  margin-top: 30px;
+}
+
+.open-link {
+  display: block;
+  color: inherit;
+}
+
+
+.location-label {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  max-width: calc(100% - 24px);
+  padding: 4px 10px;
+  background: rgba(11, 13, 12, 0.8);
+  border: 1px solid var(--gold);
+  border-radius: 4px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+
+
+
+
+.technique-card {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 22px;
+  background: rgba(20, 26, 22, 0.95);
+  border: 1px solid var(--gold);
+  border-radius: 6px;
+  text-align: center;
+  overflow: auto;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s;
+}
+
+.gallery-card:hover .technique-card {
+  opacity: 1;
+}
+
+.technique-card h4 {
+  margin: 0 0 10px;
+  color: var(--gold);
+  font-size: 16px;
+}
+
+.technique-card p {
+  margin: 0;
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+
+.lightbox {
+  display: none;
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1000;
+  padding: 24px;
+  background: rgba(5, 7, 6, 0.95);
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+.lightbox:target {
+  display: flex;
+}
+
+.close-background {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  cursor: pointer;
+}
+
+
+
+.lightbox figure {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  margin: 0;
+  max-width: 1100px;
+  max-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.lightbox img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 64vh;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.lightbox figcaption {
+  max-width: 820px;
+  max-height: 26vh;
+  margin: 0;
+  overflow: auto;
+  color: var(--text);
+  font-size: 16px;
+  font-style: normal;
+  text-align: center;
+}
+
+.lightbox h3 {
+  margin: 0 0 6px;
+  font-size: 22px;
+}
+
+.lightbox .location {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 2px 12px;
+  border: 1px solid var(--gold);
+  border-radius: 20px;
+  color: var(--gold);
+  font-size: 14px;
+}
+
+.lightbox p {
+  margin: 0;
+  line-height: 1.7;
+}
+
+
+.close-button,
+.arrow {
+  position: fixed;
+  z-index: 2;
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--panel);
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  color: var(--gold);
+  font-size: 22px;
+}
+
+.close-button:hover,
+.arrow:hover {
+  background: var(--gold);
+  color: #000;
+}
+
+.close-button {
+  top: 16px;
+  left: 18px;
+}
+
+.arrow {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+
+
+
+@media (max-width: 600px) {
+  .lightbox {
+    padding: 70px 10px 20px;
+  }
+
+  .lightbox img {
+    max-height: 50vh;
+  }
+
+  .arrow {
+    top: auto;
+    bottom: 14px;
+    transform: none;
+  }
+}

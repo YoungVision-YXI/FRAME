@@ -1,0 +1,15 @@
+
+.thanks-box {
+  padding: 60px 0;
+  text-align: center;
+}
+
+.thanks-box p {
+  margin: 0 auto;
+}
+
+@media (max-width: 600px) {
+  .thanks-box {
+    padding: 30px 0;
+  }
+}
